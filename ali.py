@@ -491,7 +491,7 @@ while True:
     ██║  ██║███████╗██║██████╔╝███████╗   ██║   ███████║
     ╚═╝  ╚═╝╚══════╝╚═╝╚═════╝ ╚══════╝   ╚═╝   ╚══════╝
 
-  ALIBEYS | TLS Client: {"Aktif" if HAS_TLS_CLIENT else "Fallback (requests)"} | Api: {len(servisler_sms)}
+  tt kali_ali44 | sms bomber 2027 | Api: {len(servisler_sms)}
 {Style.RESET_ALL}""")
 
     print(Fore.LIGHTYELLOW_EX + " Telefon numarası (+90 olmadan): " + Fore.LIGHTGREEN_EX, end="")
