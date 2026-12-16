@@ -484,7 +484,14 @@ def run_services(sms, service_list, aralik=0):
 while True:
     system("clear")
     print(f"""{Fore.RED}
-  Termux Uyumlu Mod | TLS Client: {"Aktif" if HAS_TLS_CLIENT else "Fallback (requests)"} | Api: {len(servisler_sms)}
+     █████╗ ██╗     ██╗██████╗ ███████╗██╗   ██╗███████╗
+    ██╔══██╗██║     ██║██╔══██╗██╔════╝╚██╗ ██╔╝██╔════╝
+    ███████║██║     ██║██████╔╝█████╗   ╚████╔╝ ███████╗
+    ██╔══██║██║     ██║██╔══██╗██╔══╝    ╚██╔╝  ╚════██║
+    ██║  ██║███████╗██║██████╔╝███████╗   ██║   ███████║
+    ╚═╝  ╚═╝╚══════╝╚═╝╚═════╝ ╚══════╝   ╚═╝   ╚══════╝
+
+  ALIBEYS | TLS Client: {"Aktif" if HAS_TLS_CLIENT else "Fallback (requests)"} | Api: {len(servisler_sms)}
 {Style.RESET_ALL}""")
 
     print(Fore.LIGHTYELLOW_EX + " Telefon numarası (+90 olmadan): " + Fore.LIGHTGREEN_EX, end="")
